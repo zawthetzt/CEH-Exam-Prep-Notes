@@ -3,7 +3,7 @@ layout: post
 title: "5 Nmap Flags Every CEH Candidate Must Know"
 date: 2026-04-10
 categories: [Cybersecurity, Certification]
-tags: [Nmap, CEH, Networking]
+tags: #Nmap, #CEH, #Networking
 ---
 
 As I prepare for my **Certified Ethical Hacker (CEH)** exam, I've realized that Nmap isn't just a tool—it's a core competency. If you can't interpret Nmap flags and outputs, you're leaving points on the table.
@@ -11,7 +11,7 @@ As I prepare for my **Certified Ethical Hacker (CEH)** exam, I've realized that 
 Here are the five flags that appear most frequently in exam scenarios.
 
 ### 1. The Stealth Scan (`-sS`)
-The **TCP SYN scan** is the gold standard for speed and stealth. By sending a `RST` (reset) packet before the three-way handshake completes, it often avoids triggering application-level logs.
+The **TCP SYN scan** is the gold standard for speed and stealth. Sending an `RST` (reset) packet before the three-way handshake completes often avoids triggering application-level logs.
 
 ```bash
 nmap -sS <target_ip>
@@ -30,14 +30,12 @@ T0/T1: Use these for IDS Evasion.
 T4: The "sweet spot" for lab environments and exams.
 
 ### 5. UDP Scanning (-sU)
-Many critical vulnerabilities reside in UDP-based services like SNMP or DNS. Because UDP doesn't provide a response if a port is open, these scans take longer and require specific attention.
+Many critical vulnerabilities reside in UDP-based services such as SNMP and DNS. Because UDP doesn't return a response when a port is open, these scans take longer and require closer attention.
 
 Summary Checklist
 
 -sS     SYN ScanStealthy Discovery
--sV     VersioningVulnerability Research
+-sV     Versioning Vulnerability Research
 -O      OS DetectionTarget Profiling
 -T      TimingIDS Evasion / Speed
 -sU     UDP ScanNon-TCP Services
-
-added text 
